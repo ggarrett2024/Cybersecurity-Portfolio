@@ -176,6 +176,9 @@ All scanning, packet generation, log analysis, and intrusion-detection
 testing represented in this portfolio was completed in authorized academic
 cyber-range environments.
 
+All users and passwords found in the above projects are fictional and were
+created for the sole purposes of this project.
+
 Security tools and techniques should only be used on systems and networks
 where explicit authorization has been granted.
 
