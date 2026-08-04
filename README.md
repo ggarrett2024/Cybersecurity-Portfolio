@@ -169,13 +169,6 @@ activity.
 
 [View the Network Traffic Analysis and Intrusion Detection project](REPLACE-WITH-REPOSITORY-URL)
 
-## Project Summary
-
-| Project | Primary Tools | Focus |
-|---|---|---|
-| Network Discovery and Port Analysis | Nmap, Ping, Windows, Kali Linux | Host discovery, connectivity, ports, and services |
-| Cross-Platform Log Analysis | Event Viewer, KSystemLog, journalctl, PowerShell | Account activity, privileges, event correlation, and cleanup behavior |
-| Network Traffic Analysis and Intrusion Detection | Wireshark, Snort, Nmap, Netcat | Packet analysis, reconnaissance detection, and IDS rules |
 
 ## Ethical Use
 
