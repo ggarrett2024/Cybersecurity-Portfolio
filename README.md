@@ -61,7 +61,7 @@ Microsoft networking, remote access, and web communication.
 
 ---
 
-### 2. Cross-Platform Log Analysis
+### 2. Log File Analysis
 
 This project examined security-relevant account and privilege activity in
 Windows and Linux logs.
@@ -110,7 +110,7 @@ privileges, and cleaned selected history and log data.
 - Cross-platform security monitoring
 - Digital-forensics documentation
 
-[View the Cross-Platform Log Analysis project](REPLACE-WITH-REPOSITORY-URL)
+[View the Log File Analysis project](https://github.com/ggarrett2024/log-file-analysis)
 
 ---
 
