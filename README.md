@@ -171,7 +171,7 @@ rather than hands-on tool execution. They demonstrate the ability to evaluate co
 security problems, develop structured methodologies, and account for technical, operational, 
 and organizational constraints.
 
-### Threat Hunting Capstone
+### Cyber Threat Hunting Capstone Report
 
 This capstone developed a threat-hunting mission for a healthcare environment showing 
 possible indicators of Advanced Persistent Threat activity.
@@ -196,11 +196,11 @@ coordination across security and IT teams.
 - Stakeholder communication
 - Security metrics and continuous improvement
 
-[View the Threat Hunting Capstone](./research-and-planning/threat-hunting-capstone/)
+[View the Threat Hunting Capstone](https://github.com/ggarrett2024/research-and-planning)
 
 ---
 
-### Satellite Security Research
+### Security From Afar: Challenges of Applying Effective Security for Orbiting Satellites[
 
 This research examined the cybersecurity challenges associated with protecting satellite 
 systems while accounting for limitations in power, memory, latency, and physical accessibility.
@@ -223,7 +223,7 @@ resource consumption, and operational impact.
 - Research methodology development
 - Security and performance trade-off analysis
 
-[View the Satellite Security Research](./research-and-planning/satellite-security/)
+[View the Satellite Security Research](https://github.com/ggarrett2024/research-and-planning)
 
 ## Ethical Use
 
