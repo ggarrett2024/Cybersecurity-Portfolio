@@ -1,63 +1,75 @@
 # Cybersecurity-Portfolio
-A portfolio of cybersecurity projects covering network discovery, cross-platform log analysis, packet analysis, and intrusion detection using Nmap, Wireshark, Snort, Windows, and Linux.
+A portfolio of cybersecurity projects covering vulnerability analysis, network discovery, log analysis, packet analysis, and intrusion detection using Nmap, SPARTA, Wireshark, Snort, Windows, and Linux.
 
 ## Overview
 
 This repository presents a collection of hands-on academic cybersecurity
 projects completed in authorized cyber-range environments.
 
-The projects demonstrate practical experience with network discovery,
-cross-platform log analysis, packet inspection, intrusion detection, and
-security-event interpretation across Windows and Linux systems.
+The projects demonstrate practical experience with vulnerability analysis,
+network reconnaissance, cross-platform log analysis, packet inspection,
+intrusion detection, and security-event interpretation across Windows and
+Linux systems.
 
 Each project includes documentation of the environment, methodology,
 technical findings, security relevance, and limitations of the analysis.
 
 ## Portfolio Projects
 
-### 1. Network Discovery and Port Analysis
+### 1. Network Traffic Analysis and Intrusion Detection
 
-This project examined host discovery, connectivity testing, and exposed
-network services within a SimSpace cyber range.
+This project examined packet-level network activity using Snort and
+Wireshark in an authorized cyber range.
 
-Ping and Nmap were used from Windows and Kali Linux virtual machines to test
-host availability and scan a `/24` subnet. The resulting data was reviewed to
-identify active systems, open TCP ports, and services associated with
-Microsoft networking, remote access, and web communication.
+Snort was configured on a Windows virtual machine to capture traffic
+generated from a Kali Linux system. The resulting packet capture was opened
+in Wireshark and reviewed for ICMP activity, a Netcat connection attempt, and
+an Nmap TCP SYN scan.
+
+The project also explored Snort rule structure and included educational
+custom rules associated with suspicious SMB/NTLM and HTTP authentication
+activity.
 
 #### Key activities
 
-- Reviewed a simulated enterprise network topology
-- Tested host connectivity with ICMP echo requests
-- Compared Windows and Linux Ping behavior
-- Scanned an authorized `/24` subnet with Nmap
-- Identified active hosts and exposed services
-- Examined ports associated with MSRPC, NetBIOS, SMB, RDP, and HTTP
-- Evaluated the security relevance of unnecessary or exposed services
+- Identified the correct network interface for Snort
+- Validated the Snort configuration
+- Captured packets in a Wireshark-compatible format
+- Generated controlled ICMP, TCP, Netcat, and Nmap traffic
+- Examined packet addresses, ports, protocols, and TCP flags
+- Identified an incomplete TCP connection attempt
+- Recognized repeated SYN packets associated with port scanning
+- Reviewed Snort rule headers and options
+- Developed educational custom IDS rules
+- Evaluated false-positive and detection limitations
 
 #### Tools and technologies
 
-- SimSpace cyber range
-- Nmap
-- Ping
+- Snort
+- Wireshark
 - Kali Linux
-- Windows PowerShell
-- TCP/IP
+- Windows
+- Nmap
+- Netcat
 - ICMP
-- Network service analysis
+- TCP
+- SMB
+- HTTP and HTTPS
 
 #### Skills demonstrated
 
-- Network reconnaissance
-- Host discovery
-- Port scanning
-- Service identification
-- Connectivity troubleshooting
-- Cross-platform command-line use
-- Security risk evaluation
-- Technical documentation
+- Packet capture
+- Protocol analysis
+- Intrusion detection
+- TCP flag interpretation
+- Port-scan identification
+- Wireshark analysis
+- Snort configuration
+- Signature-based detection
+- IDS rule development
+- Security-event interpretation
 
-[View the Network Discovery and Port Analysis project](REPLACE-WITH-REPOSITORY-URL)
+[View the Network Traffic Analysis and Intrusion Detection project](REPLACE-WITH-REPOSITORY-URL)
 
 ---
 
@@ -114,60 +126,51 @@ privileges, and cleaned selected history and log data.
 
 ---
 
-### 3. Network Traffic Analysis and Intrusion Detection
+### 3. Vulnerability Analysis
 
-This project examined packet-level network activity using Snort and
-Wireshark in an authorized cyber range.
+This project examined host and network vulnerability analysis using Nmap and
+SPARTA in an authorized cyber-range environment.
 
-Snort was configured on a Windows virtual machine to capture traffic
-generated from a Kali Linux system. The resulting packet capture was opened
-in Wireshark and reviewed for ICMP activity, a Netcat connection attempt, and
-an Nmap TCP SYN scan.
+Nmap was used from Windows to verify host availability, identify open TCP
+ports, and evaluate port-filtering behavior. SPARTA was used from Kali Linux
+to automate host discovery and staged Nmap scanning while providing a
+graphical overview of detected ports and services.
 
-The project also explored Snort rule structure and included educational
-custom rules associated with suspicious SMB/NTLM and HTTP authentication
-activity.
+Multiple virtual machines were analyzed to compare network exposure and
+observe how host availability and filtering affected scan results.
 
 #### Key activities
 
-- Identified the correct network interface for Snort
-- Validated the Snort configuration
-- Captured packets in a Wireshark-compatible format
-- Generated controlled ICMP, TCP, Netcat, and Nmap traffic
-- Examined packet addresses, ports, protocols, and TCP flags
-- Identified an incomplete TCP connection attempt
-- Recognized repeated SYN packets associated with port scanning
-- Reviewed Snort rule headers and options
-- Developed educational custom IDS rules
-- Evaluated false-positive and detection limitations
+- Performed host discovery using Nmap ping scans
+- Conducted TCP SYN scans to identify open ports
+- Used TCP ACK scans to evaluate port-filtering behavior
+- Analyzed open, closed, and filtered ports
+- Used SPARTA for automated host discovery and staged Nmap scanning
+- Reviewed detected services and service-version information
+- Compared Nmap and SPARTA workflows, capabilities, and limitations
 
 #### Tools and technologies
 
-- Snort
-- Wireshark
+- Nmap
+- SPARTA
 - Kali Linux
 - Windows
-- Nmap
-- Netcat
-- ICMP
-- TCP
-- SMB
-- HTTP and HTTPS
+- TCP/IP
+- TCP SYN and ACK scanning
+- Host and service enumeration
 
 #### Skills demonstrated
 
-- Packet capture
-- Protocol analysis
-- Intrusion detection
-- TCP flag interpretation
-- Port-scan identification
-- Wireshark analysis
-- Snort configuration
-- Signature-based detection
-- IDS rule development
-- Security-event interpretation
-
-[View the Network Traffic Analysis and Intrusion Detection project](REPLACE-WITH-REPOSITORY-URL)
+- Vulnerability analysis
+- Host discovery
+- Port scanning
+- Service enumeration
+- Network exposure analysis
+- Firewall and filtering analysis
+- Security risk interpretation
+- Tool comparison
+  
+[View the Vulnerability Analysis project](REPLACE-WITH-REPOSITORY-URL)
 
 
 ## Ethical Use
