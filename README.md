@@ -1,22 +1,22 @@
 # Cybersecurity Portfolio
-A portfolio of hands-on cybersecurity projects covering vulnerability analysis, network discovery, log analysis, packet analysis, and intrusion detection using Nmap, SPARTA, Wireshark, Snort, Windows, and Linux.
 
-These projects demonstrate practical experience with security tools, technical analysis, documentation, and interpretation of network and system activity.
+A portfolio of hands-on cybersecurity projects and academic research covering vulnerability analysis, network discovery, log analysis, packet analysis, intrusion detection, threat hunting, security planning, and satellite cybersecurity.
 
 ## Overview
 
-This repository presents a collection of hands-on cybersecurity
-projects completed in authorized cyber-range environments.
+This repository presents a collection of hands-on cybersecurity projects and 
+academic research completed through authorized cyber-range environments and 
+university coursework.
 
-The projects demonstrate practical experience with vulnerability analysis,
-network reconnaissance, cross-platform log analysis, packet inspection,
-intrusion detection, and security-event interpretation across Windows and
-Linux systems.
+The practical projects demonstrate experience with vulnerability analysis, 
+network reconnaissance, cross-platform log analysis, packet inspection, 
+intrusion detection, and security-event interpretation across Windows and Linux systems.
 
-Each project includes documentation of the environment, methodology,
-technical findings, security relevance, and limitations of the analysis.
+The research and planning work demonstrates experience with threat analysis, 
+security operations planning, risk assessment, research methodology development, 
+and evaluating cybersecurity challenges within healthcare and satellite environments.
 
-## Portfolio Projects
+## Projects
 
 ### 1. Intrusion Detection
 
@@ -164,6 +164,66 @@ observe how host availability and filtering affected scan results.
   
 [View the Vulnerability Analysis project](https://github.com/ggarrett2024/vulnerability-analysis)
 
+## Research and Security Planning
+
+These projects focus on cybersecurity research, threat analysis, and defensive planning 
+rather than hands-on tool execution. They demonstrate the ability to evaluate complex 
+security problems, develop structured methodologies, and account for technical, operational, 
+and organizational constraints.
+
+### Threat Hunting Capstone
+
+This capstone developed a threat-hunting mission for a healthcare environment showing 
+possible indicators of Advanced Persistent Threat activity.
+
+The proposed investigation addressed suspicious PowerShell execution, abnormal network 
+activity from legacy medical systems, increased password-reset requests, a phishing campaign, 
+and an unexplained patient-monitoring outage. The plan incorporated threat hypotheses, security 
+monitoring, containment strategies, operational requirements, HIPAA considerations, and 
+coordination across security and IT teams.
+
+#### Areas demonstrated
+
+- Threat-hunting planning
+- APT hypothesis development
+- SIEM and EDR strategy
+- Log and network analysis planning
+- Credential-compromise investigation
+- Medical IoT security
+- Incident containment planning
+- HIPAA-aware security operations
+- Risk management
+- Stakeholder communication
+- Security metrics and continuous improvement
+
+[View the Threat Hunting Capstone](./research-and-planning/threat-hunting-capstone/)
+
+---
+
+### Satellite Security Research
+
+This research examined the cybersecurity challenges associated with protecting satellite 
+systems while accounting for limitations in power, memory, latency, and physical accessibility.
+
+The research considered threats affecting space, ground, and communication-link segments, 
+including jamming, spoofing, denial-of-service activity, signal manipulation, and data injection. 
+It also proposed a resource-conscious testing methodology for evaluating security effectiveness, 
+resource consumption, and operational impact.
+
+#### Areas demonstrated
+
+- Cybersecurity research
+- Literature review and technical synthesis
+- Satellite communications security
+- Threat and risk analysis
+- Security architecture planning
+- Intrusion-detection research
+- Cryptographic security concepts
+- Resource-constrained security
+- Research methodology development
+- Security and performance trade-off analysis
+
+[View the Satellite Security Research](./research-and-planning/satellite-security/)
 
 ## Ethical Use
 
