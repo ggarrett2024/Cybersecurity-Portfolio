@@ -16,7 +16,7 @@ technical findings, security relevance, and limitations of the analysis.
 
 ## Portfolio Projects
 
-### 1. Network Traffic Analysis and Intrusion Detection
+### 1. Intrusion Detection
 
 This project examined packet-level network activity using Snort and
 Wireshark in an authorized cyber range.
@@ -69,7 +69,7 @@ activity.
 - IDS rule development
 - Security-event interpretation
 
-[View the Network Traffic Analysis and Intrusion Detection project](https://github.com/ggarrett2024/intrusion-detection)
+[View the Intrusion Detection project](https://github.com/ggarrett2024/intrusion-detection)
 
 ---
 
