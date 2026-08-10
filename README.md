@@ -48,26 +48,22 @@ associated with SMB/NTLM and HTTP authentication activity.
 
 - Snort
 - Wireshark
-- Kali Linux
-- Windows
 - Nmap
 - Netcat
+- Kali Linux
+- Windows
 - ICMP
-- TCP
+- TCP/IP
 - SMB
 - HTTP and HTTPS
 
 #### Skills demonstrated
 
-- Packet capture
+- Network traffic analysis
 - Protocol analysis
 - Intrusion detection
-- TCP flag interpretation
-- Port-scan identification
 - Wireshark analysis
-- Snort configuration
-- Signature-based detection
-- IDS rule development
+- Snort configuration and rule development
 - Security-event interpretation
 
 [View the Intrusion Detection project](https://github.com/ggarrett2024/intrusion-detection)
@@ -103,25 +99,24 @@ privileges, and cleaned selected history and log data.
 #### Tools and technologies
 
 - Windows Event Viewer
-- Windows Security logs
-- Windows PowerShell logs
-- Kali Linux
-- `journalctl`
 - KSystemLog
-- PowerShell
+- `journalctl`
+- `systemd-journald`
 - Splunk research
-- Base64 analysis
+- Windows
+- Kali Linux
+- PowerShell
+- Windows `.evtx` logs
+- Base64 decoding
 
 #### Skills demonstrated
 
 - Log analysis
 - Event correlation
 - Incident investigation
-- Account-management auditing
-- Privilege-escalation detection
+- Account and privilege auditing
 - PowerShell-event analysis
 - Cross-platform security monitoring
-- Digital-forensics documentation
 
 [View the Log File Analysis project](https://github.com/ggarrett2024/log-file-analysis)
 
@@ -157,19 +152,15 @@ observe how host availability and filtering affected scan results.
 - Kali Linux
 - Windows
 - TCP/IP
-- TCP SYN and ACK scanning
-- Host and service enumeration
 
 #### Skills demonstrated
 
 - Vulnerability analysis
-- Host discovery
-- Port scanning
-- Service enumeration
+- Network reconnaissance
+- Port and service enumeration
 - Network exposure analysis
 - Firewall and filtering analysis
 - Security risk interpretation
-- Tool comparison
   
 [View the Vulnerability Analysis project](https://github.com/ggarrett2024/vulnerabilty-analysis)
 
@@ -185,8 +176,6 @@ and were created solely for the lab environments.
 
 Security tools and techniques should only be used on systems and networks
 where explicit authorization has been granted.
-
-## Limitations
 
 ## Limitations
 
