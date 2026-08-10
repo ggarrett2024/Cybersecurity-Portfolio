@@ -199,7 +199,7 @@ portfolio.
 ## About This Portfolio
 
 This portfolio was created to demonstrate applied cybersecurity skills
-through documented academic projects.
+through documented projects.
 
 The emphasis is placed on explaining what was performed, how the evidence
 was interpreted, why the activity matters from a security perspective, and
