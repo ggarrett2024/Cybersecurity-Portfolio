@@ -69,7 +69,7 @@ activity.
 - IDS rule development
 - Security-event interpretation
 
-[View the Network Traffic Analysis and Intrusion Detection project](REPLACE-WITH-REPOSITORY-URL)
+[View the Network Traffic Analysis and Intrusion Detection project](https://github.com/ggarrett2024/intrusion-detection)
 
 ---
 
@@ -170,7 +170,7 @@ observe how host availability and filtering affected scan results.
 - Security risk interpretation
 - Tool comparison
   
-[View the Vulnerability Analysis project](REPLACE-WITH-REPOSITORY-URL)
+[View the Vulnerability Analysis project](https://github.com/ggarrett2024/vulnerabilty-analysis)
 
 
 ## Ethical Use
