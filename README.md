@@ -1,5 +1,7 @@
-# Cybersecurity-Portfolio
-A portfolio of cybersecurity projects covering vulnerability analysis, network discovery, log analysis, packet analysis, and intrusion detection using Nmap, SPARTA, Wireshark, Snort, Windows, and Linux.
+# Cybersecurity Portfolio
+A portfolio of hands-on cybersecurity projects covering vulnerability analysis, network discovery, log analysis, packet analysis, and intrusion detection using Nmap, SPARTA, Wireshark, Snort, Windows, and Linux.
+
+These projects demonstrate practical experience with security tools, technical analysis, documentation, and interpretation of network and system activity.
 
 ## Overview
 
@@ -26,9 +28,8 @@ generated from a Kali Linux system. The resulting packet capture was opened
 in Wireshark and reviewed for ICMP activity, a Netcat connection attempt, and
 an Nmap TCP SYN scan.
 
-The project also explored Snort rule structure and included educational
-custom rules associated with suspicious SMB/NTLM and HTTP authentication
-activity.
+The project also explored Snort rule structure and included custom detection rules 
+associated with SMB/NTLM and HTTP authentication activity.
 
 #### Key activities
 
@@ -179,22 +180,22 @@ All scanning, packet generation, log analysis, and intrusion-detection
 testing represented in this portfolio was completed in authorized academic
 cyber-range environments.
 
-All users and passwords found in the above projects are fictional and were
-created for the sole purposes of this project.
+All user accounts and passwords referenced in these projects are fictional 
+and were created solely for the lab environments.
 
 Security tools and techniques should only be used on systems and networks
 where explicit authorization has been granted.
 
 ## Limitations
 
-These projects were completed as academic exercises in controlled
-environments.
+## Limitations
 
-The observed activity was intentionally generated for analysis and does not
-represent a confirmed real-world intrusion. Custom detection rules and
-security interpretations are educational examples and would require
-additional testing, validation, and tuning before production use.
+These projects were completed as academic exercises in controlled environments.
 
-Raw logs, unrestricted scripts, complete packet captures, credentials, and
-other potentially sensitive lab materials are not included in the public
-portfolio.
+The observed activity was intentionally generated for analysis and 
+does not represent a confirmed real-world intrusion. Custom detection rules and 
+security interpretations are educational examples and would require additional testing, 
+validation, and tuning before production use.
+
+Sensitive or unnecessary lab materials, including credentials and complete raw datasets, 
+are not included in the public portfolio.
