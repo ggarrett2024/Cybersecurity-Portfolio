@@ -196,11 +196,11 @@ coordination across security and IT teams.
 - Stakeholder communication
 - Security metrics and continuous improvement
 
-[View the Threat Hunting Capstone](https://github.com/ggarrett2024/research-and-planning)
+[View the Cyber Threat Hunting Capstone Report](https://github.com/ggarrett2024/research-and-planning)
 
 ---
 
-### Security From Afar: Challenges of Applying Effective Security for Orbiting Satellites[
+### Security From Afar: Challenges of Applying Effective Security for Orbiting Satellites
 
 This research examined the cybersecurity challenges associated with protecting satellite 
 systems while accounting for limitations in power, memory, latency, and physical accessibility.
@@ -223,7 +223,7 @@ resource consumption, and operational impact.
 - Research methodology development
 - Security and performance trade-off analysis
 
-[View the Satellite Security Research](https://github.com/ggarrett2024/research-and-planning)
+[View the Security From Afar Report](https://github.com/ggarrett2024/research-and-planning)
 
 ## Ethical Use
 
