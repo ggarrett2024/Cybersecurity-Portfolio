@@ -3,7 +3,7 @@ A portfolio of cybersecurity projects covering vulnerability analysis, network d
 
 ## Overview
 
-This repository presents a collection of hands-on academic cybersecurity
+This repository presents a collection of hands-on cybersecurity
 projects completed in authorized cyber-range environments.
 
 The projects demonstrate practical experience with vulnerability analysis,
@@ -198,12 +198,3 @@ additional testing, validation, and tuning before production use.
 Raw logs, unrestricted scripts, complete packet captures, credentials, and
 other potentially sensitive lab materials are not included in the public
 portfolio.
-
-## About This Portfolio
-
-This portfolio was created to demonstrate applied cybersecurity skills
-through documented projects.
-
-The emphasis is placed on explaining what was performed, how the evidence
-was interpreted, why the activity matters from a security perspective, and
-what limitations apply to the conclusions.
