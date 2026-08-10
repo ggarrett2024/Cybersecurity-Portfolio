@@ -162,7 +162,7 @@ observe how host availability and filtering affected scan results.
 - Firewall and filtering analysis
 - Security risk interpretation
   
-[View the Vulnerability Analysis project](https://github.com/ggarrett2024/vulnerabilty-analysis)
+[View the Vulnerability Analysis project](https://github.com/ggarrett2024/vulnerability-analysis)
 
 
 ## Ethical Use
